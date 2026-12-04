@@ -712,6 +712,176 @@ footer {
         padding: 45px 20px;
     }
 }
+
+/* SOCIAL MEDIA PERFORMANCE */
+
+.performance-section {
+    margin-top: 65px;
+}
+
+.performance-heading {
+    margin-bottom: 30px;
+}
+
+.performance-heading h3 {
+    font-size: 28px;
+    margin-bottom: 10px;
+}
+
+.performance-heading p {
+    color: #aeb5c4;
+    font-size: 14px;
+    line-height: 1.8;
+}
+
+.performance-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 22px;
+}
+
+.performance-card {
+    background: #202a3b;
+    border: 1px solid #303a4d;
+    border-radius: 15px;
+    padding: 15px;
+    overflow: hidden;
+    transition: .3s;
+}
+
+.performance-card:hover {
+    transform: translateY(-5px);
+    border-color: #a69cff;
+}
+
+.performance-platform {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    color: white;
+    font-size: 14px;
+    font-weight: 700;
+    margin-bottom: 15px;
+}
+
+.performance-platform i {
+    font-size: 21px;
+    color: #a69cff;
+}
+
+.performance-card img {
+    width: 100%;
+    height: 250px;
+    object-fit: contain;
+    background: #151e2c;
+    border-radius: 9px;
+}
+
+.performance-card p {
+    color: #c4cad5;
+    font-size: 12px;
+    margin-top: 13px;
+}
+
+@media(max-width: 850px) {
+    .performance-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .performance-card img {
+        height: auto;
+        max-height: 450px;
+    }
+}
+/* IMAGE ZOOM */
+.performance-card img {
+    cursor: zoom-in;
+    transition: .3s;
+}
+
+.performance-card img:hover {
+    opacity: .85;
+    transform: scale(1.02);
+}
+
+/* LIGHTBOX */
+.image-lightbox {
+    display: none;
+    position: fixed;
+    z-index: 9999;
+    inset: 0;
+    background: rgba(0, 0, 0, .92);
+    justify-content: center;
+    align-items: center;
+    padding: 30px;
+}
+
+.image-lightbox.show {
+    display: flex;
+}
+
+.image-lightbox img {
+    max-width: 95%;
+    max-height: 90vh;
+    object-fit: contain;
+    border-radius: 10px;
+    animation: zoomIn .25s ease;
+}
+
+.lightbox-close {
+    position: absolute;
+    top: 20px;
+    right: 30px;
+    color: white;
+    font-size: 35px;
+    cursor: pointer;
+    background: none;
+    border: none;
+}
+
+@keyframes zoomIn {
+    from {
+        transform: scale(.8);
+        opacity: 0;
+    }
+    to {
+        transform: scale(1);
+        opacity: 1;
+    }
+}
+.about-visual {
+    width: 100%;
+    height: 450px;
+    border-radius: 20px;
+    overflow: hidden;
+    background: #202a3b;
+}
+
+.about-visual img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center;
+    display: block;
+}
+.profile-card {
+    text-align: center;
+}
+
+.profile-card img {
+    width: 220px;
+    height: 220px;
+    object-fit: cover;
+    object-position: center;
+    border-radius: 50%;
+    border: 6px solid rgba(101, 88, 232, 0.25);
+    margin-bottom: 20px;
+    box-shadow: 0 10px 35px rgba(101, 88, 232, 0.2);
+}
+
+.profile-card h3 {
+    margin-bottom: 8px;
+}
 </style>
 </head>
 
@@ -720,7 +890,7 @@ footer {
 <!-- NAVBAR -->
 <header>
     <div class="container navbar">
-        <a href="#home" class="logo">MY<span>PORTFOLIO.</span></a>
+        <a href="#home" class="logo">PORTOFOLIO<span> CREATIVE.</span></a>
 
         <ul class="nav-links" id="navLinks">
             <li><a href="#home">Home</a></li>
@@ -753,9 +923,9 @@ footer {
             </h1>
 
             <p>
-                Halo! Saya [Nama Kamu], seorang Social Media Specialist
+                Halo! Saya Oni Pradini Saprudin seorang Social Media Specialist
                 yang memiliki ketertarikan pada content creation,
-                digital marketing, dan social media strategy.
+                digital marketing, social media strategy, videography & photography & dunia AI.
                 Saya senang mengubah ide kreatif menjadi konten
                 yang menarik dan berdampak.
             </p>
@@ -773,9 +943,10 @@ footer {
 
         <div class="hero-visual reveal">
             <div class="profile-card">
-                <!-- Ganti ikon dengan foto profil -->
-                <i class="fas fa-user-circle"></i>
-                <h3>[Nama Kamu]</h3>
+                <img src="IMG_8145.HEIC.heif"
+                     alt="Oni Pradini Saprudin">
+
+                <h3>Oni Pradini Saprudin</h3>
                 <p>Social Media Specialist</p>
             </div>
 
@@ -798,7 +969,8 @@ footer {
     <div class="container about-grid">
 
         <div class="about-visual reveal">
-            <i class="fas fa-user-tie"></i>
+            <img src="rakum-oni2.jpg"
+                 alt="Foto Oni Pradini Saprudin">
         </div>
 
         <div class="about-text reveal">
@@ -808,14 +980,14 @@ footer {
             </h2>
 
             <p>
-                Saya adalah seorang profesional di bidang social media
+                Saya adalah seorang profesional di bidang sosial media
                 yang berfokus pada pengembangan strategi konten,
                 pengelolaan media sosial, produksi konten visual,
                 serta analisis performa digital.
             </p>
 
             <p>
-                Bagi saya, social media bukan hanya tentang membuat
+                Bagi saya, sosial media bukan hanya tentang membuat
                 konten yang menarik, tetapi juga bagaimana sebuah
                 konten dapat membangun komunikasi, meningkatkan
                 brand awareness, dan menghasilkan dampak bagi bisnis.
@@ -824,7 +996,7 @@ footer {
             <div class="about-info">
                 <div class="info-item">
                     <small>Nama</small>
-                    <strong>[Nama Lengkap]</strong>
+                    <strong>Oni Pradini Saprudin</strong>
                 </div>
 
                 <div class="info-item">
@@ -834,12 +1006,12 @@ footer {
 
                 <div class="info-item">
                     <small>Domisili</small>
-                    <strong>[Kota, Indonesia]</strong>
+                    <strong>Cilacap, Indonesia</strong>
                 </div>
 
                 <div class="info-item">
                     <small>Email</small>
-                    <strong>[Email Kamu]</strong>
+                    <strong>onipradini@gmail.com</strong>
                 </div>
             </div>
         </div>
@@ -867,9 +1039,9 @@ footer {
                 </div>
                 <h3>Education</h3>
                 <p>
-                    <strong>[Nama Institusi]</strong><br>
-                    [Jurusan / Program Studi]<br>
-                    [Tahun Masuk - Tahun Lulus]
+                    <strong>Politeknik Negeri Cilacap</strong><br>
+                    Teknik Informatika<br>
+                    2020-2023
                 </p>
             </div>
 
@@ -878,11 +1050,15 @@ footer {
                 <div class="card-icon">
                     <i class="fas fa-certificate"></i>
                 </div>
-                <h3>Certificates</h3>
+                <h3>Certificates & Training</h3>
                 <p>
-                    • [Nama Sertifikat 1]<br>
-                    • [Nama Sertifikat 2]<br>
-                    • [Nama Sertifikat 3]
+                    • Pelatihan AI Automation n8n (2026)<br>
+                    • Pelatihan Basic Digital Marketing (2025)<br>
+                    • Pelatihan & Sertifikasi Junior Web Developer VSGA (2023)
+                    • Sertifikasi Mikrotik MTCNA (2022)
+                    • Sertifikasi Cisco Networking Academy (2020)
+                    • Pelatihan Bahasa Python Dasar (2020)
+                    
                 </p>
                 <div class="skill-tags">
                     <span>Certification</span>
@@ -900,6 +1076,7 @@ footer {
                 <div class="skill-tags">
                     <span>Content Planning</span>
                     <span>Copywriting</span>
+                    <span>Videography & Photography</span>
                     <span>Video Editing</span>
                     <span>Content Strategy</span>
                     <span>Social Media Management</span>
@@ -927,7 +1104,7 @@ footer {
                         <span>Canva</span>
                         <span>CapCut</span>
                         <span>Adobe Photoshop</span>
-                        <span>Adobe Premiere Pro</span>
+                      
                     </div>
                 </div>
 
@@ -938,6 +1115,7 @@ footer {
                         <span>Meta Business Suite</span>
                         <span>TikTok</span>
                         <span>Instagram</span>
+                        <span>Facebook</span>
                         <span>YouTube Studio</span>
                     </div>
                 </div>
@@ -949,7 +1127,9 @@ footer {
                         <span>Google Analytics</span>
                         <span>Google Sheets</span>
                         <span>Google Drive</span>
+                        <span>Tiktok Studio</span>
                         <span>Meta Ads Manager</span>
+                        <span>Notion</span>
                     </div>
                 </div>
 
@@ -967,13 +1147,13 @@ footer {
         <h2 class="section-title">Work Experience.</h2>
         <p class="section-desc">
             Perjalanan dan pengalaman profesional saya
-            dalam dunia digital dan media sosial.
+            dalam dunia digital dan media sosial dari 2024 sampai sekarang.
         </p>
 
         <div class="timeline">
 
             <div class="timeline-item reveal">
-                <div class="timeline-date">[BULAN TAHUN] - PRESENT</div>
+                <div class="timeline-date">Januari 2024 - Sekarang</div>
                 <h3>Social Media Specialist / Content Creator</h3>
                 <h4>Property Sidareja</h4>
 
@@ -994,12 +1174,11 @@ footer {
             </div>
 
             <div class="timeline-item reveal">
-                <div class="timeline-date">[TAHUN]</div>
-                <h3>[Posisi / Pengalaman Sebelumnya]</h3>
-                <h4>[Nama Perusahaan / Organisasi]</h4>
+                <div class="timeline-date">Juli 2025 - Sekarang</div>
+                <h3>Editor (Freelance)</h3>
+                <h4>Conten Creator MLBB (RIJEK)</h4>
                 <p>
-                    Tuliskan tanggung jawab, pengalaman,
-                    dan kontribusi selama menjalankan pekerjaan ini.
+                    Bertanggung jawab memproduksi konten video sesuai brief & bahan konten yang telah diberikan sesuai deadline.
                 </p>
             </div>
 
@@ -1009,68 +1188,96 @@ footer {
 </section>
 
 <!-- 5. MY WORKS -->
+
+<!-- MY WORKS -->
 <section class="works-section" id="works">
     <div class="container">
 
         <div class="section-label">PORTFOLIO & PROJECTS</div>
-        <h2 class="section-title">Some Things I've Created.</h2>
+        <h2 class="section-title">My Editing Works.</h2>
         <p class="section-desc">
-            Beberapa hasil pekerjaan, proyek, dan konten
-            yang pernah saya kerjakan.
+            Kumpulan hasil karya video editing yang pernah
+            saya kerjakan dalam bidang properti dan gaming.
         </p>
 
         <div class="works-grid">
 
+            <!-- PROPERTY SIDAREJA -->
             <div class="work-card reveal">
-                <div class="work-image">
-                    <i class="fas fa-video"></i>
-                </div>
+
+                <!-- <div class="work-image">
+                    <img src="images/property-portfolio.jpg"
+                         alt="Video Editing Property Sidareja">
+                </div> -->
+
                 <div class="work-content">
-                    <div class="work-category">CONTENT CREATION</div>
-                    <h3>Social Media Content</h3>
+
+                    <div class="work-category">
+                        PROPERTY CONTENT
+                    </div>
+
+                    <h3>Property Sidareja</h3>
+
                     <p>
-                        Produksi konten video pendek, reels,
-                        TikTok, dan konten promosi bisnis.
+                        Hasil produksi dan editing video untuk
+                        kebutuhan pemasaran properti, mulai dari
+                        video promosi rumah, room tour, progres
+                        pembangunan, hingga konten edukasi properti.
                     </p>
-                    <a href="#" class="work-link">
-                        View Project <i class="fas fa-arrow-right"></i>
+
+                    <!-- <div class="skill-tags">
+                        <span>Video Editing</span>
+                        <span>Content Creation</span>
+                        <span>Property Marketing</span>
+                    </div> -->
+
+                    <a href="https://drive.google.com/drive/folders/1lnU9KH9mbSBJ4KmxkPlE_kiM0GJXZbUm?usp=drive_link"
+                       target="_blank"
+                       class="work-link">
+                        View My Videos
+                        <i class="fas fa-arrow-right"></i>
                     </a>
+
                 </div>
             </div>
 
-            <div class="work-card reveal">
-                <div class="work-image">
-                    <i class="fas fa-bullhorn"></i>
-                </div>
-                <div class="work-content">
-                    <div class="work-category">DIGITAL MARKETING</div>
-                    <h3>Digital Advertising Campaign</h3>
-                    <p>
-                        Perencanaan dan pengelolaan campaign
-                        iklan untuk meningkatkan jangkauan
-                        dan menghasilkan leads.
-                    </p>
-                    <a href="#" class="work-link">
-                        View Project <i class="fas fa-arrow-right"></i>
-                    </a>
-                </div>
-            </div>
 
+            <!-- MLBB CONTENT CREATOR -->
             <div class="work-card reveal">
-                <div class="work-image">
-                    <i class="fas fa-pen-nib"></i>
-                </div>
+
+                <!-- <div class="work-image">
+                    <img src="images/mlbb-portfolio.jpg"
+                         alt="Video Editing MLBB Content Creator">
+                </div> -->
+
                 <div class="work-content">
-                    <div class="work-category">CONTENT STRATEGY</div>
-                    <h3>Content Planning & Strategy</h3>
+
+                    <div class="work-category">
+                        GAMING CONTENT
+                    </div>
+
+                    <h3>MLBB Content Creator</h3>
+
                     <p>
-                        Pengembangan ide konten, content pillar,
-                        kalender publikasi, dan strategi
-                        komunikasi brand.
+                        Pengalaman editing video untuk konten
+                        Mobile Legends: Bang Bang, dengan fokus
+                        pada video entertainment, gameplay,
+                        highlight, dan konten media sosial.
                     </p>
-                    <a href="#" class="work-link">
-                        View Project <i class="fas fa-arrow-right"></i>
+
+                    <!-- <div class="skill-tags">
+                        <span>Video Editing</span>
+                        <span>Gaming Content</span>
+                        <span>Short-form Video</span>
+                    </div> -->
+
+                    <a href="https://www.tiktok.com/@rijekk_?_r=1&_t=ZS-9Bt4rQZMBgw"
+                       target="_blank"
+                       class="work-link">
+                        Visit Creator Account
+                        <i class="fas fa-arrow-right"></i>
                     </a>
+
                 </div>
             </div>
 
@@ -1078,6 +1285,7 @@ footer {
 
     </div>
 </section>
+
 
 <!-- ACHIEVEMENTS -->
 <section class="achievement">
@@ -1098,32 +1306,89 @@ footer {
         <div class="stats-grid">
 
             <div class="stat-card reveal">
-                <h3>[150K+]</h3>
+                <h3>300K+</h3>
                 <p>Views pada konten terbaik</p>
             </div>
 
             <div class="stat-card reveal">
-                <h3>[XX%]</h3>
+                <h3>100%+</h3>
                 <p>Pertumbuhan engagement</p>
             </div>
 
             <div class="stat-card reveal">
-                <h3>[XX+]</h3>
+                <h3>1000+</h3>
                 <p>Konten telah diproduksi</p>
             </div>
 
             <div class="stat-card reveal">
-                <h3>[XX+]</h3>
+                <h3>10+</h3>
                 <p>Campaign / Project dikelola</p>
             </div>
 
         </div>
+        <!-- SOCIAL MEDIA PERFORMANCE -->
+<div class="performance-section">
 
-        <p style="font-size:11px;color:#929bad;margin-top:20px">
-            *Sesuaikan angka dengan data pencapaian aktual dan periode pengukuran.
+    <div class="performance-heading">
+        <div class="section-label" style="color:#a69cff">
+            SOCIAL MEDIA ANALYTICS
+        </div>
+        <h3>Account Performance.</h3>
+        <p>
+            Dokumentasi performa akun media sosial
+            yang dikelola selama periode pekerjaan.
         </p>
+    </div>
+
+    <div class="performance-grid">
+
+        <!-- TIKTOK -->
+        <div class="performance-card reveal">
+            <div class="performance-platform">
+                <i class="fab fa-tiktok"></i>
+                <span>TikTok Analytics</span>
+            </div>
+
+            <img src="Screenshot_20261204_130020_TikTok.JPG"
+                 alt="Performa akun TikTok" onclick="openPreview(this)">
+
+            <p>Performa akun TikTok</p>
+        </div>
+
+        <!-- INSTAGRAM -->
+        <div class="performance-card reveal">
+            <div class="performance-platform">
+                <i class="fab fa-instagram"></i>
+                <span>Instagram Insights</span>
+            </div>
+
+            <img src="Screenshot_20261204_130131_Instagram.JPG"
+                 alt="Performa akun Instagram" onclick="openPreview(this)">
+
+            <p>Performa akun Instagram</p>
+        </div>
+
+        <!-- FACEBOOK -->
+        <div class="performance-card reveal">
+            <div class="performance-platform">
+                <i class="fab fa-facebook"></i>
+                <span>Facebook Insights</span>
+            </div>
+
+            <img src="fb-1.png"
+                 alt="Performa akun Facebook" onclick="openPreview(this)">
+
+            <p>Performa akun Facebook</p>
+        </div>
 
     </div>
+</div>
+
+       
+
+    </div>
+
+    
 </section>
 
 <!-- 6. CONTACT -->
@@ -1144,7 +1409,7 @@ footer {
                 kesempatan kerja, proyek, dan kolaborasi.
             </p>
 
-            <a href="https://wa.me/62XXXXXXXXXX"
+            <a href="https://wa.me/6282219403873"
                target="_blank" class="btn">
                 <i class="fab fa-whatsapp"></i>
                 Let's Talk
@@ -1152,39 +1417,40 @@ footer {
 
             <div class="social-links">
 
-                <a href="https://instagram.com/username"
+                <a href="https://instagram.com/oni.ps"
                    target="_blank" aria-label="Instagram">
                     <i class="fab fa-instagram"></i>
                 </a>
 
-                <a href="https://linkedin.com/in/username"
+                <!-- <a href="https://linkedin.com/in/username"
                    target="_blank" aria-label="LinkedIn">
                     <i class="fab fa-linkedin-in"></i>
-                </a>
+                </a> -->
 
-                <a href="mailto:emailkamu@gmail.com"
+                <a href="onipradini@gmail.com"
                    aria-label="Email">
                     <i class="fas fa-envelope"></i>
                 </a>
 
-                <a href="https://tiktok.com/@username"
+                <!-- <a href="https://tiktok.com/@username"
                    target="_blank" aria-label="TikTok">
                     <i class="fab fa-tiktok"></i>
-                </a>
+                </a> -->
 
             </div>
 
         </div>
 
     </div>
+    
 </section>
 
 <footer>
-    <p>© 2026 [Nama Kamu]. All Rights Reserved.</p>
-    <p style="margin-top:7px">
+    <p>© 2026 Oni Pradini Saprudin. All Rights Reserved.</p>
+    <!-- <p style="margin-top:7px">
         Designed with <i class="fas fa-heart" style="color:#6558e8"></i>
         and creativity.
-    </p>
+    </p> -->
 </footer>
 
 <script>
@@ -1211,7 +1477,47 @@ const observer = new IntersectionObserver(entries => {
 document.querySelectorAll('.reveal').forEach(element => {
     observer.observe(element);
 });
+
+// IMAGE PREVIEW / ZOOM
+function openPreview(image) {
+    const lightbox = document.getElementById('imageLightbox');
+    const preview = document.getElementById('previewImage');
+
+    preview.src = image.src;
+    preview.alt = image.alt;
+
+    lightbox.classList.add('show');
+    document.body.style.overflow = 'hidden';
+}
+
+function closePreview(event) {
+    if (event && event.target.id !== 'imageLightbox') return;
+
+    document.getElementById('imageLightbox').classList.remove('show');
+    document.body.style.overflow = '';
+}
+
+// Close with ESC
+document.addEventListener('keydown', function(event) {
+    if (event.key === 'Escape') {
+        document.getElementById('imageLightbox').classList.remove('show');
+        document.body.style.overflow = '';
+    }
+});
 </script>
+
+<div class="image-lightbox" id="imageLightbox"
+     onclick="closePreview(event)">
+
+    <button class="lightbox-close"
+            onclick="closePreview()">
+        &times;
+    </button>
+
+    <img id="previewImage" src="" alt="Preview gambar"
+         onclick="event.stopPropagation()">
+
+</div>
 
 </body>
 </html>
